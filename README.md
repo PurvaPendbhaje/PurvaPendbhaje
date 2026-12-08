@@ -116,6 +116,15 @@ Agent evaluation used 25 validation incidents. Analysis acceptance and citation-
 
 ## 06 // COMBAT HISTORY — GitHub Activity
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PurvaPendbhaje/PurvaPendbhaje/output/soul-snake.svg" alt="Reyna Soul Energy Contribution Animation" width="100%"/>
+</p>
+
+<p align="center">
+  <b>◈ SOUL ENERGY — EVERY COMMIT MAKES ME STRONGER ◈</b>
+</p>
+
+
 [View my repositories and contribution activity](https://github.com/PurvaPendbhaje?tab=repositories)
 
 <!-- Contribution animation will be added in the next step. -->
